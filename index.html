@@ -180,24 +180,62 @@
     </main>
 
     <section id="contact" class="container contact-section fade-in">
-        <div class="car-card">
-            <div class="card-body">
-                <h2>Contact Us</h2>
-                <form id="contact-form" class="contact-form">
-                    <div class="field-group">
-                        <label for="name">Name</label>
-                        <input id="name" name="name" type="text" required>
+        <div class="contact-shell">
+            <div class="contact-copy">
+                <p class="eyebrow contact-eyebrow">Get in touch</p>
+                <h2 class="section-title contact-title">Let's find your next car</h2>
+                <p class="contact-lead">Share what you're after and our team will reply with matching options, pricing, and test-drive availability.</p>
+
+                <div class="contact-points">
+                    <div class="contact-point">
+                        <span>📍</span>
+                        <div>
+                            <strong>Showroom</strong>
+                            <p>Colombo, Sri Lanka</p>
+                        </div>
                     </div>
-                    <div class="field-group">
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" required>
+                    <div class="contact-point">
+                        <span>⏱️</span>
+                        <div>
+                            <strong>Reply time</strong>
+                            <p>Usually within 24 hours</p>
+                        </div>
                     </div>
-                    <div class="field-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
+                    <div class="contact-point">
+                        <span>📞</span>
+                        <div>
+                            <strong>Call us</strong>
+                            <p>+94 77 402 7391</p>
+                        </div>
                     </div>
-                    <button class="btn primary" type="submit">Send Message</button>
-                </form>
+                </div>
+            </div>
+
+            <div class="contact-card car-card">
+                <div class="card-body">
+                    <h3>Send a message</h3>
+                    <p class="contact-card-copy">Tell us your budget, model preference, or trade-in details.</p>
+                    <form id="contact-form" class="contact-form">
+                        <div class="contact-form-grid">
+                            <div class="field-group">
+                                <label for="name">Name</label>
+                                <input id="name" name="name" type="text" placeholder="Your name" required>
+                            </div>
+                            <div class="field-group">
+                                <label for="email">Email</label>
+                                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+                        <div class="field-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us what you're looking for" required></textarea>
+                        </div>
+                        <div class="contact-form-footer">
+                            <p class="contact-note">No spam. Just a fast response from our sales team.</p>
+                            <button class="btn primary" type="submit">Send Message</button>
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
@@ -218,7 +256,7 @@
             </div>
             <div>
                 <h4 class="footer-subtitle">Contact</h4>
-                <p class="footer-text">+94 77 123 4567</p>
+                <p class="footer-text">+94 77 402 7391</p>
                 <p class="footer-text">sales@autovision.lk</p>
             </div>
         </div>
