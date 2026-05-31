@@ -6,7 +6,7 @@ AutoVision is a premium car marketplace landing page built with plain HTML, CSS,
 
 If you publish this project with GitHub Pages or any static hosting provider, add the live URL here:
 
-`https://your-username.github.io/your-repo-name/`
+`[https://your-username.github.io/your-repo-name/](https://github.com/Thushara1020/AutoVision-)`
 
 ## Features
 
